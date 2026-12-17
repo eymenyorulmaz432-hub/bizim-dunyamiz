@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Little World ♥</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- KARŞILAMA SAYFASI -->
+    <main id="welcomePage" class="page welcome-page">
+        <div class="welcome-content">
+            <p class="eyebrow">A LITTLE PLACE FOR US</p>
+            <h1>Our Little World</h1>
+            <p class="welcome-subtitle">Hoş geldin, Birtanem.</p>
+            <p class="welcome-text">
+                Burası bizim küçük dünyamız.<br>
+                Anılarımızın, şarkılarımızın ve<br>
+                birbirimize söyleyeceklerimizin yeri.
+            </p>
+            <button id="enterButton" class="main-button">
+                Dünyamıza gir <span>♥</span>
+            </button>
+            <div class="welcome-decoration">✦</div>
+        </div>
+    </main>
+
+
+    <!-- ANA MENÜ -->
+    <main id="menuPage" class="page menu-page hidden">
+        <div class="page-heading">
+            <p class="eyebrow">JUST YOU AND ME</p>
+            <h1>Bizim Dünyamız</h1>
+            <p>Birlikte biriktirdiğimiz küçük şeyler...</p>
+        </div>
+
+        <div class="menu-grid">
+            <button class="menu-card" data-page="memories">
+                <span class="card-icon">♡</span>
+                <span class="card-title">Anılarımız</span>
+                <span class="card-description">Birlikte yaşadığımız güzel anlar</span>
+            </button>
+
+            <button class="menu-card" data-page="letters">
+                <span class="card-icon">✉</span>
+                <span class="card-title">Mektuplarım</span>
+                <span class="card-description">Sana söylemek istediklerim</span>
+            </button>
+
+            <button class="menu-card" data-page="songs">
+                <span class="card-icon">♫</span>
+                <span class="card-title">Şarkılarımız</span>
+                <span class="card-description">Bize eşlik eden melodiler</span>
+            </button>
+
+            <button class="menu-card" data-page="birthday">
+                <span class="card-icon">✧</span>
+                <span class="card-title">Doğum Günü</span>
+                <span class="card-description">Senin için küçük bir sürpriz</span>
+            </button>
+        </div>
+
+        <p class="menu-footer">Made with love ♥</p>
+    </main>
+
+
+    <!-- ANILARIMIZ -->
+    <main id="memoriesPage" class="page content-page hidden">
+        <button class="back-button" id="memoriesBack">← Ana sayfa</button>
+
+        <div class="page-heading">
+            <p class="eyebrow">OUR MEMORIES</p>
+            <h1>Anılarımız</h1>
+            <p>Her fotoğrafın içinde biraz biz varız.</p>
+        </div>
+
+        <section class="gallery-section">
+            <h2>Fotoğraflarımız</h2>
+            <div id="gallery" class="gallery-grid"></div>
+        </section>
+
+        <section class="gallery-section video-section">
+            <h2>Videolarımız</h2>
+            <div id="videosGrid" class="videos-grid"></div>
+        </section>
+    </main>
+
+
+    <!-- FOTOĞRAF BÜYÜTME -->
+    <div id="lightbox" class="lightbox hidden">
+        <button id="closeLightbox" class="lightbox-close">×</button>
+        <button id="prevPhoto" class="lightbox-arrow prev-arrow">‹</button>
+        <img id="lightboxImage" src="" alt="Anımız">
+        <button id="nextPhoto" class="lightbox-arrow next-arrow">›</button>
+        <p id="photoCounter" class="photo-counter"></p>
+    </div>
+
+
+    <!-- MEKTUPLARIM -->
+    <main id="lettersPage" class="page content-page hidden">
+        <button class="back-button" id="lettersBack">← Ana sayfa</button>
+
+        <div class="page-heading">
+            <p class="eyebrow">LETTERS FOR YOU</p>
+            <h1>Mektuplarım</h1>
+            <p>Her zarfın içinde sana ait birkaç kelime var.</p>
+        </div>
+
+        <div id="lettersGrid" class="letters-grid"></div>
+
+        <div id="letterModal" class="letter-modal hidden">
+            <div class="letter-paper">
+                <button id="closeLetter" class="letter-close">×</button>
+                <p class="letter-small-title">A LETTER FOR YOU</p>
+                <h2 id="letterTitle"></h2>
+                <div id="letterContent" class="letter-content"></div>
+                <div class="letter-end">♥</div>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- ŞARKILARIMIZ -->
+    <main id="songsPage" class="page content-page hidden">
+        <button class="back-button" id="songsBack">← Ana sayfa</button>
+
+        <div class="page-heading">
+            <p class="eyebrow">OUR SOUNDTRACK</p>
+            <h1>Şarkılarımız</h1>
+            <p>Bize ait melodiler, bize ait anılar...</p>
+        </div>
+
+        <div class="spotify-container">
+            <div class="spotify-intro">
+                <span class="music-symbol">♫</span>
+                <h2>Our Little World</h2>
+                <p>Bizim şarkılarımız.</p>
+            </div>
+
+            <iframe
+                title="Bizim Spotify çalma listemiz"
+                src="https://open.spotify.com/embed/playlist/52U205SM4FaVnWnEYnfMeM?utm_source=generator&theme=0"
+                width="100%"
+                height="500"
+                frameborder="0"
+                allowfullscreen
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+
+            <p class="spotify-note">Her şarkıda biraz biz varız. ♥</p>
+        </div>
+    </main>
+
+
+    <!-- DOĞUM GÜNÜ - 17 YAŞININ BAŞLANGICI -->
+    <main id="birthdayPage" class="page content-page hidden">
+
+        <div id="birthdayStars" class="birthday-stars"></div>
+
+        <button class="back-button birthday-back" id="birthdayBack">
+            ← Ana sayfa
+        </button>
+
+        <!-- SİNEMATİK AÇILIŞ -->
+        <section id="birthdayIntro" class="birthday-intro">
+            <p class="birthday-overline">A NEW CHAPTER BEGINS</p>
+
+            <div class="intro-number-wrap">
+                <span class="intro-glow"></span>
+                <span class="intro-number">17</span>
+            </div>
+
+            <p class="intro-caption">Bir yaş daha değil, yepyeni bir hikâye...</p>
+
+            <button id="beginBirthday" class="birthday-start-button">
+                Hikâyeni keşfet <span>✦</span>
+            </button>
+
+            <div class="intro-bottom">YOUR STORY · CHAPTER 17</div>
+        </section>
+
+
+        <!-- DOĞUM GÜNÜNÜN ANA SAHNESİ -->
+        <div id="birthdayExperience" class="birthday-experience hidden">
+
+            <section class="birthday-hero">
+                <p class="birthday-overline">THIS IS YOUR MOMENT</p>
+
+                <div class="hero-number">17</div>
+
+                <h1>İyi ki doğdun</h1>
+
+                <p class="hero-subtitle">
+                    17 yaşının ilk sayfasına hoş geldin.
+                </p>
+
+                <div class="hero-divider">
+                    <span></span> ✦ <span></span>
+                </div>
+
+                <p class="hero-description">
+                    Önünde keşfedilmeyi bekleyen kocaman bir dünya,
+                    yaşanacak güzel günler ve beraber biriktireceğimiz
+                    daha nice anılar var.
+                </p>
+
+                <a href="#birthdayMemories" class="discover-link">
+                    Bu güzel hikâyeye göz at <span>↓</span>
+                </a>
+            </section>
+
+
+            <!-- FOTOĞRAF SAHNESİ -->
+            <section id="birthdayMemories" class="birthday-memories">
+                <p class="birthday-section-label">LITTLE MOMENTS, BIG MEMORIES</p>
+
+                <h2>Hikâyemizden kareler</h2>
+
+                <p class="birthday-section-description">
+                    Geçmişten birkaç güzel anı,
+                    yeni yaşına küçük bir hatıra olsun.
+                </p>
+
+                <div class="birthday-photo-film">
+                    <div class="birthday-photo photo-one">
+                        <img src="fotoğraflar/3.jpg" alt="Birlikte güzel bir anımız">
+                        <span>01 · OUR MOMENT</span>
+                    </div>
+
+                    <div class="birthday-photo photo-two">
+                        <img src="fotoğraflar/4.jpg" alt="Birlikte güzel bir anımız">
+                        <span>02 · A LITTLE MEMORY</span>
+                    </div>
+
+                    <div class="birthday-photo photo-three">
+                        <img src="fotoğraflar/5.jpg" alt="Birlikte güzel bir anımız">
+                        <span>03 · JUST US</span>
+                    </div>
+
+                    <div class="birthday-photo photo-four">
+                        <img src="fotoğraflar/6.jpg" alt="Birlikte güzel bir anımız">
+                        <span>04 · FOREVER A MEMORY</span>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- ÖZEL MEKTUP -->
+            <section class="birthday-letter-section">
+                <div class="birthday-letter-decoration">✧</div>
+
+                <p class="birthday-section-label">A LETTER FOR YOUR 17TH</p>
+
+                <h2> Küçük bir not...</h2>
+
+                <div class="birthday-letter-card">
+                    <div class="letter-card-top">17 · A NEW BEGINNING</div>
+
+                    <p id="birthdayTypewriter" class="birthday-typewriter"></p>
+
+                    <span class="birthday-letter-heart">♥</span>
+                </div>
+
+                <button id="replayLetter" class="replay-letter-button">
+                    Mektubu yeniden oku ↻
+                </button>
+            </section>
+
+
+            <!-- DİLEK SAHNESİ -->
+            <section class="birthday-wish-section">
+                <div class="wish-stars">✦　✧　✦</div>
+
+                <p class="birthday-section-label">MAKE A WISH</p>
+
+                <h2>Şimdi bir dilek tut...</h2>
+
+                <p>
+                    Yeni yaşın sana mutluluk, huzur,
+                    kahkaha ve unutamayacağın güzellikler getirsin.
+                </p>
+
+                <button id="makeWishButton" class="make-wish-button">
+                    Dileğimi tuttum <span>✧</span>
+                </button>
+
+                <div id="wishMessage" class="wish-message hidden">
+                    <div class="wish-big-star">✦</div>
+                    <h3>17. yaşın kutlu olsun!</h3>
+                    <p>Umarım bu yeni bölüm, şimdiye kadarki en güzel hikâyen olur.</p>
+                    <div class="wish-final-heart">♥</div>
+                </div>
+            </section>
+
+            <footer class="birthday-footer">
+                <span>CHAPTER 17</span>
+                <p>Bu hikâyenin daha anlatılacak çok güzel sayfaları var.</p>
+                <div>♥</div>
+            </footer>
+
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

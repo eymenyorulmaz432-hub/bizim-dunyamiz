@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap');
 
 * {
@@ -38,7 +39,7 @@ button {
     min-height: 100vh;
     width: 100%;
     padding: 45px 7%;
-    animation: pageAppear 0.8s ease;
+    animation: pageAppear .8s ease;
 }
 
 @keyframes pageAppear {
@@ -52,8 +53,6 @@ button {
     letter-spacing: 5px;
     margin-bottom: 20px;
 }
-
-/* KARŞILAMA */
 
 .welcome-page {
     display: flex;
@@ -101,11 +100,11 @@ button {
     margin-top: 40px;
     padding: 15px 30px;
     border: 1px solid #c58b9e;
-    border-radius: 2px;
+    border-radius: 35px;
     color: #f5e7eb;
-    background: rgba(255,255,255,0.04);
+    background: rgba(255,255,255,.04);
     letter-spacing: 1px;
-    transition: 0.4s;
+    transition: .4s;
 }
 
 .main-button span {
@@ -127,10 +126,8 @@ button {
 }
 
 @keyframes sparkle {
-    50% { opacity: 0.3; transform: rotate(90deg) scale(1.3); }
+    50% { opacity: .3; transform: rotate(90deg) scale(1.3); }
 }
-
-/* ANA MENÜ */
 
 .menu-page {
     display: flex;
@@ -173,7 +170,7 @@ button {
     background: linear-gradient(145deg, #492337, #301725);
     border: 1px solid #795064;
     color: var(--text);
-    transition: 0.4s;
+    transition: .4s;
 }
 
 .menu-card:hover {
@@ -207,8 +204,6 @@ button {
     letter-spacing: 3px;
 }
 
-/* ORTAK İÇ SAYFA */
-
 .content-page {
     position: relative;
     padding-top: 35px;
@@ -220,7 +215,7 @@ button {
     color: #d9a6b5;
     font-size: 13px;
     padding: 10px 0;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .back-button:hover {
@@ -232,7 +227,7 @@ button {
     margin-top: 25px;
 }
 
-/* FOTOĞRAF GALERİSİ */
+/* GALERİ */
 
 .gallery-section {
     max-width: 1150px;
@@ -263,19 +258,31 @@ button {
     position: relative;
 }
 
-.gallery-item:nth-child(7n + 1) { grid-row: span 2; }
-.gallery-item:nth-child(7n + 4) { grid-column: span 2; }
+.gallery-item:nth-child(7n+1) {
+    grid-row: span 2;
+}
+
+.gallery-item:nth-child(7n+4) {
+    grid-column: span 2;
+}
 
 .gallery-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.7s;
+    transition: transform .7s;
 }
 
-.gallery-item:hover img { transform: scale(1.07); }
-.gallery-item:hover { border-color: #d9a6b5; }
+.gallery-item:hover img {
+    transform: scale(1.07);
+}
+
+.gallery-item:hover {
+    border-color: #d9a6b5;
+}
+
+/* VİDEOLAR */
 
 .videos-grid {
     display: grid;
@@ -296,15 +303,17 @@ button {
     background: #160d13;
 }
 
-.video-section { margin-top: 70px; }
+.video-section {
+    margin-top: 70px;
+}
 
-/* FOTOĞRAF LIGHTBOX */
+/* FOTOĞRAF BÜYÜTME */
 
 .lightbox {
     position: fixed;
     inset: 0;
     z-index: 1000;
-    background: rgba(12, 5, 10, 0.96);
+    background: rgba(12,5,10,.96);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -349,7 +358,7 @@ button {
     font-size: 12px;
 }
 
-/* MEKTUPLAR - VINTAGE LOVE LETTERS */
+/* MEKTUPLAR */
 
 .letters-grid {
     max-width: 1000px;
@@ -367,47 +376,37 @@ button {
     perspective: 1100px;
     isolation: isolate;
     background:
-        repeating-linear-gradient(
-            0deg,
-            rgba(115, 83, 54, 0.025) 0px,
-            rgba(115, 83, 54, 0.025) 1px,
-            transparent 1px,
-            transparent 4px
-        ),
+        repeating-linear-gradient(0deg, rgba(115,83,54,.025) 0, rgba(115,83,54,.025) 1px, transparent 1px, transparent 4px),
         linear-gradient(145deg, #f5e8d0, #e6d1b0 70%, #d9bd96);
     border: 1px solid #b89a72;
-    box-shadow:
-        0 15px 30px rgba(0,0,0,0.27),
-        inset 0 0 25px rgba(132, 93, 53, 0.12);
-    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    box-shadow: 0 15px 30px rgba(0,0,0,.27), inset 0 0 25px rgba(132,93,53,.12);
+    transition: transform .5s ease, box-shadow .5s ease;
 }
 
-.envelope:nth-child(3n + 1) { transform: rotate(-1.2deg); }
-.envelope:nth-child(3n + 2) { transform: rotate(0.8deg); }
-.envelope:nth-child(3n) { transform: rotate(-0.4deg); }
+.envelope:nth-child(3n+1) { transform: rotate(-1.2deg); }
+.envelope:nth-child(3n+2) { transform: rotate(.8deg); }
+.envelope:nth-child(3n) { transform: rotate(-.4deg); }
 
 .envelope:hover {
-    transform: translateY(-9px) rotate(0deg);
-    box-shadow:
-        0 22px 38px rgba(0,0,0,0.35),
-        inset 0 0 25px rgba(132, 93, 53, 0.12);
+    transform: translateY(-9px) rotate(0);
+    box-shadow: 0 22px 38px rgba(0,0,0,.35), inset 0 0 25px rgba(132,93,53,.12);
 }
 
-.envelope::before {
+.envelope:before {
     content: "";
     position: absolute;
     inset: 9px;
-    border: 1px solid rgba(151, 112, 67, 0.55);
+    border: 1px solid rgba(151,112,67,.55);
     pointer-events: none;
     z-index: 6;
 }
 
-.envelope::after {
+.envelope:after {
     content: "✦";
     position: absolute;
     bottom: 13px;
     right: 17px;
-    color: rgba(139, 101, 62, 0.65);
+    color: rgba(139,101,62,.65);
     font-size: 12px;
     z-index: 6;
     pointer-events: none;
@@ -428,16 +427,11 @@ button {
     left: 9%;
     top: 10%;
     background:
-        repeating-linear-gradient(
-            0deg,
-            transparent 0px,
-            transparent 25px,
-            rgba(153, 119, 81, 0.09) 26px
-        ),
+        repeating-linear-gradient(0deg, transparent 0, transparent 25px, rgba(153,119,81,.09) 26px),
         #fff8e9;
     border: 1px solid #ddc7a4;
-    box-shadow: 0 3px 9px rgba(70, 43, 26, 0.13);
-    transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.25, 1);
+    box-shadow: 0 3px 9px rgba(70,43,26,.13);
+    transition: transform 1.2s cubic-bezier(.2,.7,.25,1);
 }
 
 .envelope-front {
@@ -457,7 +451,7 @@ button {
     background: linear-gradient(160deg, #e8d3b1, #c9a97f);
     clip-path: polygon(0 0, 100% 0, 50% 100%);
     transform-origin: top center;
-    transition: transform 1.25s cubic-bezier(0.2, 0.7, 0.25, 1);
+    transition: transform 1.25s cubic-bezier(.2,.7,.25,1);
     z-index: 5;
     backface-visibility: visible;
 }
@@ -467,7 +461,7 @@ button {
     z-index: 7;
     top: 53%;
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translate(-50%,-50%);
     width: 43px;
     height: 43px;
     display: flex;
@@ -475,22 +469,18 @@ button {
     justify-content: center;
     border-radius: 50%;
     color: #f4d9c9;
-    background:
-        radial-gradient(circle at 35% 30%, #b86c72, #762c40 65%, #4d1b2d);
+    background: radial-gradient(circle at 35% 30%, #b86c72, #762c40 65%, #4d1b2d);
     border: 2px solid #a96b70;
-    box-shadow:
-        0 3px 7px rgba(0,0,0,0.35),
-        inset 0 2px 5px rgba(255,255,255,0.22),
-        inset 0 -3px 5px rgba(0,0,0,0.2);
+    box-shadow: 0 3px 7px rgba(0,0,0,.35), inset 0 2px 5px rgba(255,255,255,.22), inset 0 -3px 5px rgba(0,0,0,.2);
     font-size: 19px;
-    transition: opacity 0.55s, transform 0.55s;
+    transition: opacity .55s, transform .55s;
 }
 
-.envelope-seal::before {
+.envelope-seal:before {
     content: "";
     position: absolute;
     inset: 4px;
-    border: 1px solid rgba(255, 221, 202, 0.35);
+    border: 1px solid rgba(255,221,202,.35);
     border-radius: 50%;
 }
 
@@ -501,22 +491,24 @@ button {
 
 .envelope.opening .envelope-seal {
     opacity: 0;
-    transform: translate(-50%, -50%) scale(0.65);
+    transform: translate(-50%,-50%) scale(.65);
 }
 
-.envelope.opening .envelope-paper { transform: translateY(-48px); }
+.envelope.opening .envelope-paper {
+    transform: translateY(-48px);
+}
 
 .letter-modal {
     position: fixed;
     inset: 0;
     z-index: 1100;
-    background: rgba(20, 8, 15, 0.91);
+    background: rgba(20,8,15,.91);
     backdrop-filter: blur(5px);
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 25px;
-    animation: fadeIn 0.7s ease;
+    animation: fadeIn .7s ease;
 }
 
 .letter-paper {
@@ -528,23 +520,18 @@ button {
     padding: 70px 60px;
     color: #49352d;
     background:
-        radial-gradient(ellipse at 0% 0%, rgba(171, 135, 91, 0.12), transparent 45%),
-        radial-gradient(ellipse at 100% 100%, rgba(171, 135, 91, 0.12), transparent 45%),
-        repeating-linear-gradient(
-            0deg,
-            transparent 0px,
-            transparent 31px,
-            rgba(144, 112, 79, 0.10) 32px
-        ),
+        radial-gradient(ellipse at 0 0, rgba(171,135,91,.12), transparent 45%),
+        radial-gradient(ellipse at 100% 100%, rgba(171,135,91,.12), transparent 45%),
+        repeating-linear-gradient(0deg, transparent 0, transparent 31px, rgba(144,112,79,.1) 32px),
         #f7eedf;
     border: 1px solid #c8ad86;
-    outline: 1px solid rgba(200, 173, 134, 0.4);
+    outline: 1px solid rgba(200,173,134,.4);
     outline-offset: 6px;
-    box-shadow: 0 25px 80px rgba(0,0,0,0.5);
-    animation: paperAppear 1s cubic-bezier(0.2, 0.7, 0.25, 1);
+    box-shadow: 0 25px 80px rgba(0,0,0,.5);
+    animation: paperAppear 1s cubic-bezier(.2,.7,.25,1);
 }
 
-.letter-paper::before {
+.letter-paper:before {
     content: "✧";
     position: absolute;
     top: 20px;
@@ -554,16 +541,16 @@ button {
     font-size: 19px;
 }
 
-.letter-paper::after {
+.letter-paper:after {
     content: "";
     position: absolute;
     inset: 14px;
-    border: 1px solid rgba(177, 144, 101, 0.3);
+    border: 1px solid rgba(177,144,101,.3);
     pointer-events: none;
 }
 
 @keyframes paperAppear {
-    from { opacity: 0; transform: translateY(45px) scale(0.94); }
+    from { opacity: 0; transform: translateY(45px) scale(.94); }
     to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
@@ -576,7 +563,7 @@ button {
     background: none;
     color: #795c4d;
     font-size: 31px;
-    transition: transform 0.3s;
+    transition: transform .3s;
 }
 
 .letter-close:hover {
@@ -623,32 +610,27 @@ button {
     z-index: 2;
 }
 
-/* VINTAGE BORDO ŞARKILARIMIZ */
+/* ŞARKILAR */
 
 #songsPage {
     background:
-        radial-gradient(ellipse at 50% 35%, rgba(113, 45, 67, 0.32), transparent 55%),
+        radial-gradient(ellipse at 50% 35%, rgba(113,45,67,.32), transparent 55%),
         linear-gradient(135deg, #241019, #401a2a 55%, #211019);
     position: relative;
     overflow: hidden;
 }
 
-#songsPage::before,
-#songsPage::after {
+#songsPage:before,
+#songsPage:after {
     content: "✦";
     position: absolute;
-    color: rgba(211, 169, 126, 0.23);
+    color: rgba(211,169,126,.23);
     font-size: 90px;
     pointer-events: none;
 }
 
-#songsPage::before { top: 150px; left: 7%; }
-
-#songsPage::after {
-    bottom: 100px;
-    right: 8%;
-    font-size: 65px;
-}
+#songsPage:before { top: 150px; left: 7%; }
+#songsPage:after { bottom: 100px; right: 8%; font-size: 65px; }
 
 #songsPage .page-heading {
     margin-top: 35px;
@@ -664,7 +646,7 @@ button {
 
 #songsPage .page-heading h1 {
     color: #e3c2a1;
-    text-shadow: 0 3px 15px rgba(0,0,0,0.4);
+    text-shadow: 0 3px 15px rgba(0,0,0,.4);
     font-size: clamp(58px, 8vw, 88px);
 }
 
@@ -681,7 +663,9 @@ button {
     z-index: 2;
 }
 
-#songsPage .back-button:hover { color: #fff0d9; }
+#songsPage .back-button:hover {
+    color: #fff0d9;
+}
 
 .spotify-container {
     width: min(720px, 100%);
@@ -689,13 +673,11 @@ button {
     padding: 38px;
     position: relative;
     z-index: 1;
-    background:
-        linear-gradient(145deg, rgba(255, 244, 224, 0.08), rgba(255, 244, 224, 0.015)),
-        #351722;
+    background: linear-gradient(145deg, rgba(255,244,224,.08), rgba(255,244,224,.015)), #351722;
     border: 1px solid #a17a58;
-    outline: 1px solid rgba(193, 155, 111, 0.25);
+    outline: 1px solid rgba(193,155,111,.25);
     outline-offset: 7px;
-    box-shadow: 0 25px 65px rgba(0,0,0,0.4);
+    box-shadow: 0 25px 65px rgba(0,0,0,.4);
 }
 
 .spotify-intro {
@@ -703,7 +685,7 @@ button {
     margin-bottom: 30px;
     position: relative;
     padding-bottom: 28px;
-    border-bottom: 1px solid rgba(193, 155, 111, 0.35);
+    border-bottom: 1px solid rgba(193,155,111,.35);
 }
 
 .music-symbol {
@@ -722,7 +704,7 @@ button {
     animation: vinylSpin 18s linear infinite;
 }
 
-.music-symbol::after {
+.music-symbol:after {
     content: "♥";
     position: absolute;
     inset: 0;
@@ -740,7 +722,7 @@ button {
 }
 
 @keyframes vinylSpin {
-    from { transform: rotate(0deg); }
+    from { transform: rotate(0); }
     to { transform: rotate(360deg); }
 }
 
@@ -765,10 +747,10 @@ button {
     display: block;
     width: 100%;
     min-height: 500px;
-    border: 1px solid rgba(193, 155, 111, 0.5);
+    border: 1px solid rgba(193,155,111,.5);
     border-radius: 5px;
     background: #171017;
-    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    box-shadow: 0 12px 30px rgba(0,0,0,.3);
 }
 
 .spotify-note {
@@ -780,10 +762,7 @@ button {
     letter-spacing: 1px;
 }
 
-/* =====================================================
-   DOĞUM GÜNÜ - SİNEMATİK 17 YAŞ TASARIMI
-   Bu bölüm yalnızca birthdayPage'i etkiler.
-===================================================== */
+/* DOĞUM GÜNÜ */
 
 #birthdayPage {
     position: relative;
@@ -792,8 +771,8 @@ button {
     padding: 30px 7% 0;
     color: #f7e9d8;
     background:
-        radial-gradient(ellipse at 50% 15%, rgba(126, 72, 58, 0.28), transparent 45%),
-        radial-gradient(ellipse at 15% 65%, rgba(95, 39, 57, 0.3), transparent 40%),
+        radial-gradient(ellipse at 50% 15%, rgba(126,72,58,.28), transparent 45%),
+        radial-gradient(ellipse at 15% 65%, rgba(95,39,57,.3), transparent 40%),
         linear-gradient(160deg, #160d12, #2a111c 48%, #120b10);
 }
 
@@ -818,18 +797,16 @@ button {
     height: 3px;
     border-radius: 50%;
     background: #f4d8a6;
-    box-shadow: 0 0 10px 2px rgba(231, 185, 119, 0.55);
+    box-shadow: 0 0 10px 2px rgba(231,185,119,.55);
     opacity: 0;
     animation: birthdayTwinkle var(--duration) ease-in-out infinite;
     animation-delay: var(--delay);
 }
 
 @keyframes birthdayTwinkle {
-    0%, 100% { opacity: 0.08; transform: scale(0.5); }
-    50% { opacity: 0.9; transform: scale(1.5); }
+    0%, 100% { opacity: .08; transform: scale(.5); }
+    50% { opacity: .9; transform: scale(1.5); }
 }
-
-/* Açılış sahnesi */
 
 .birthday-intro {
     min-height: calc(100vh - 100px);
@@ -864,7 +841,7 @@ button {
     width: 75%;
     height: 75%;
     border-radius: 50%;
-    background: rgba(183, 126, 73, 0.15);
+    background: rgba(183,126,73,.15);
     filter: blur(55px);
     animation: introGlow 4s ease-in-out infinite;
 }
@@ -881,17 +858,17 @@ button {
     background: linear-gradient(145deg, #fff1ce 8%, #d8ad70 42%, #9d6847 75%, #f2d7a6);
     background-clip: text;
     -webkit-background-clip: text;
-    filter: drop-shadow(0 0 30px rgba(205, 153, 93, 0.25));
-    animation: numberReveal 2s cubic-bezier(0.16, 1, 0.3, 1) both;
+    filter: drop-shadow(0 0 30px rgba(205,153,93,.25));
+    animation: numberReveal 2s cubic-bezier(.16,1,.3,1) both;
 }
 
 @keyframes numberReveal {
-    from { opacity: 0; transform: scale(0.72); filter: blur(12px); }
+    from { opacity: 0; transform: scale(.72); filter: blur(12px); }
     to { opacity: 1; transform: scale(1); filter: blur(0); }
 }
 
 @keyframes introGlow {
-    0%, 100% { opacity: 0.45; transform: scale(0.85); }
+    0%, 100% { opacity: .45; transform: scale(.85); }
     50% { opacity: 1; transform: scale(1.12); }
 }
 
@@ -900,7 +877,7 @@ button {
     font-family: 'Playfair Display', serif;
     font-size: clamp(14px, 2vw, 18px);
     font-style: italic;
-    letter-spacing: 0.5px;
+    letter-spacing: .5px;
     margin-top: 5px;
 }
 
@@ -908,11 +885,11 @@ button {
     margin-top: 45px;
     padding: 15px 29px;
     color: #f3dfbd;
-    background: rgba(185, 139, 87, 0.08);
-    border: 1px solid rgba(205, 168, 116, 0.65);
+    background: rgba(185,139,87,.08);
+    border: 1px solid rgba(205,168,116,.65);
     letter-spacing: 1.5px;
     font-size: 11px;
-    transition: 0.4s ease;
+    transition: .4s ease;
 }
 
 .birthday-start-button span {
@@ -921,20 +898,18 @@ button {
 }
 
 .birthday-start-button:hover {
-    background: rgba(185, 139, 87, 0.2);
-    box-shadow: 0 0 30px rgba(196, 147, 91, 0.18);
+    background: rgba(185,139,87,.2);
+    box-shadow: 0 0 30px rgba(196,147,91,.18);
     transform: translateY(-4px);
 }
 
 .intro-bottom {
     position: absolute;
     bottom: 20px;
-    color: rgba(210, 180, 142, 0.5);
+    color: rgba(210,180,142,.5);
     font-size: 8px;
     letter-spacing: 5px;
 }
-
-/* Ana doğum günü sahnesi */
 
 .birthday-experience {
     max-width: 1100px;
@@ -968,7 +943,7 @@ button {
     background: linear-gradient(145deg, #fff0d0, #d9ae75 48%, #966344);
     background-clip: text;
     -webkit-background-clip: text;
-    text-shadow: 0 10px 50px rgba(202, 153, 96, 0.12);
+    text-shadow: 0 10px 50px rgba(202,153,96,.12);
 }
 
 .birthday-hero h1 {
@@ -1021,7 +996,7 @@ button {
     text-decoration: none;
     font-size: 10px;
     letter-spacing: 2px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .discover-link span {
@@ -1035,13 +1010,11 @@ button {
     50% { transform: translateY(7px); }
 }
 
-/* Fotoğraf filmi */
-
 .birthday-memories {
     padding: 90px 0 115px;
     text-align: center;
-    border-top: 1px solid rgba(193, 155, 111, 0.17);
-    border-bottom: 1px solid rgba(193, 155, 111, 0.17);
+    border-top: 1px solid rgba(193,155,111,.17);
+    border-bottom: 1px solid rgba(193,155,111,.17);
 }
 
 .birthday-section-label {
@@ -1078,20 +1051,20 @@ button {
 .birthday-photo {
     padding: 9px 9px 14px;
     background: linear-gradient(145deg, #f0dfc5, #d6bd9a);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
-    transition: transform 0.6s ease, box-shadow 0.6s ease;
+    box-shadow: 0 15px 35px rgba(0,0,0,.35);
+    transition: transform .6s ease, box-shadow .6s ease;
     opacity: 0;
     animation: photoEnter 1s ease forwards;
 }
 
-.birthday-photo:nth-child(1) { transform: rotate(-3deg); animation-delay: 0.1s; }
-.birthday-photo:nth-child(2) { transform: rotate(2deg) translateY(14px); animation-delay: 0.3s; }
-.birthday-photo:nth-child(3) { transform: rotate(-1.5deg) translateY(-5px); animation-delay: 0.5s; }
-.birthday-photo:nth-child(4) { transform: rotate(3deg) translateY(10px); animation-delay: 0.7s; }
+.birthday-photo:nth-child(1) { transform: rotate(-3deg); animation-delay: .1s; }
+.birthday-photo:nth-child(2) { transform: rotate(2deg) translateY(14px); animation-delay: .3s; }
+.birthday-photo:nth-child(3) { transform: rotate(-1.5deg) translateY(-5px); animation-delay: .5s; }
+.birthday-photo:nth-child(4) { transform: rotate(3deg) translateY(10px); animation-delay: .7s; }
 
 .birthday-photo:hover {
-    transform: translateY(-12px) rotate(0deg) scale(1.04);
-    box-shadow: 0 25px 45px rgba(0,0,0,0.45);
+    transform: translateY(-12px) rotate(0) scale(1.04);
+    box-shadow: 0 25px 45px rgba(0,0,0,.45);
     z-index: 2;
 }
 
@@ -1116,8 +1089,6 @@ button {
     margin-top: 12px;
 }
 
-/* Özel mektup */
-
 .birthday-letter-section {
     padding: 115px 0 120px;
     text-align: center;
@@ -1140,13 +1111,13 @@ button {
     text-align: left;
     color: #4d392d;
     background:
-        radial-gradient(ellipse at 0 0, rgba(164, 119, 68, 0.13), transparent 45%),
-        radial-gradient(ellipse at 100% 100%, rgba(164, 119, 68, 0.12), transparent 45%),
+        radial-gradient(ellipse at 0 0, rgba(164,119,68,.13), transparent 45%),
+        radial-gradient(ellipse at 100% 100%, rgba(164,119,68,.12), transparent 45%),
         #f3e5ce;
     border: 1px solid #b99a70;
-    outline: 1px solid rgba(185, 154, 112, 0.3);
+    outline: 1px solid rgba(185,154,112,.3);
     outline-offset: 6px;
-    box-shadow: 0 25px 65px rgba(0,0,0,0.32);
+    box-shadow: 0 25px 65px rgba(0,0,0,.32);
 }
 
 .letter-card-top {
@@ -1181,18 +1152,18 @@ button {
     color: #c9a477;
     font-size: 10px;
     letter-spacing: 1px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
-.replay-letter-button:hover { color: #f0d2ad; }
-
-/* Dilek ve final */
+.replay-letter-button:hover {
+    color: #f0d2ad;
+}
 
 .birthday-wish-section {
     padding: 100px 15px 110px;
     text-align: center;
-    border-top: 1px solid rgba(193, 155, 111, 0.17);
-    background: radial-gradient(ellipse at 50% 55%, rgba(143, 88, 63, 0.13), transparent 60%);
+    border-top: 1px solid rgba(193,155,111,.17);
+    background: radial-gradient(ellipse at 50% 55%, rgba(143,88,63,.13), transparent 60%);
 }
 
 .wish-stars {
@@ -1215,20 +1186,22 @@ button {
     margin-top: 38px;
     padding: 16px 28px;
     border: 1px solid #b78b5c;
-    background: rgba(183, 139, 92, 0.08);
+    background: rgba(183,139,92,.08);
     color: #e9d1ad;
     font-size: 11px;
     letter-spacing: 1px;
-    transition: 0.4s;
+    transition: .4s;
 }
 
 .make-wish-button:hover {
-    background: rgba(183, 139, 92, 0.2);
-    box-shadow: 0 0 35px rgba(204, 155, 97, 0.2);
+    background: rgba(183,139,92,.2);
+    box-shadow: 0 0 35px rgba(204,155,97,.2);
     transform: translateY(-4px);
 }
 
-.make-wish-button span { margin-left: 8px; }
+.make-wish-button span {
+    margin-left: 8px;
+}
 
 .wish-message {
     margin: 50px auto 0;
@@ -1237,14 +1210,14 @@ button {
 }
 
 @keyframes wishReveal {
-    from { opacity: 0; transform: translateY(25px) scale(0.96); }
+    from { opacity: 0; transform: translateY(25px) scale(.96); }
     to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 .wish-big-star {
     color: #e8c58e;
     font-size: 42px;
-    text-shadow: 0 0 25px rgba(232, 197, 142, 0.65);
+    text-shadow: 0 0 25px rgba(232,197,142,.65);
     animation: sparkle 2.5s infinite ease-in-out;
 }
 
@@ -1278,14 +1251,14 @@ button {
 }
 
 @keyframes sparkFly {
-    from { opacity: 1; transform: translate(0, 0) scale(0.5) rotate(0deg); }
-    to { opacity: 0; transform: translate(var(--x), var(--y)) scale(1.8) rotate(120deg); }
+    from { opacity: 1; transform: translate(0,0) scale(.5) rotate(0); }
+    to { opacity: 0; transform: translate(var(--x),var(--y)) scale(1.8) rotate(120deg); }
 }
 
 .birthday-footer {
     padding: 35px 10px 45px;
     text-align: center;
-    border-top: 1px solid rgba(193, 155, 111, 0.17);
+    border-top: 1px solid rgba(193,155,111,.17);
 }
 
 .birthday-footer span {
@@ -1307,11 +1280,262 @@ button {
     font-size: 17px;
 }
 
-/* GENEL ANİMASYON */
-
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
+}
+
+/* TAKVİM - BORDO / VINTAGE */
+
+#calendarPage {
+    background: radial-gradient(ellipse at 50% 15%, rgba(113,59,80,.2), transparent 50%), transparent;
+}
+
+#calendarPage .page-heading h1 {
+    color: #e7b8c4;
+}
+
+.countdown-card {
+    max-width: 760px;
+    margin: 0 auto 38px;
+    padding: 34px 25px;
+    text-align: center;
+    background: linear-gradient(145deg, rgba(113,59,80,.55), rgba(48,23,37,.8));
+    border: 1px solid #8b5a6e;
+    box-shadow: 0 18px 45px rgba(0,0,0,.22);
+}
+
+.calendar-kicker {
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: #d9a6b5;
+}
+
+.countdown-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    color: #f1dce3;
+    font-size: clamp(22px, 4vw, 32px);
+    margin: 13px 0 5px;
+}
+
+.countdown-date {
+    color: #c9a9b5;
+    font-size: 12px;
+}
+
+.countdown-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    color: #e6b8c6;
+    line-height: 1.15;
+    margin-top: 8px;
+    text-shadow: 0 0 25px rgba(217,166,181,.2);
+}
+
+.countdown-caption {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #cbb7c0;
+}
+
+.calendar-layout {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.calendar-panel,
+.calendar-events-panel,
+.milestone-panel {
+    padding: 27px;
+    background: rgba(49,23,37,.78);
+    border: 1px solid #704357;
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+}
+
+.calendar-month-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 23px;
+}
+
+.calendar-month-bar h2,
+.calendar-events-panel h2,
+.milestone-panel h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    color: #e8c2cd;
+    font-size: 22px;
+}
+
+.calendar-month-bar button {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #805368;
+    background: #482337;
+    color: #edcbd5;
+    font-size: 25px;
+    line-height: 1;
+}
+
+.calendar-weekdays,
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0,1fr));
+    gap: 7px;
+    text-align: center;
+}
+
+.calendar-weekdays {
+    margin-bottom: 10px;
+    color: #b993a3;
+    font-size: 10px;
+}
+
+.calendar-day {
+    min-height: 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid transparent;
+    color: #e8d9de;
+    font-size: 12px;
+    position: relative;
+}
+
+.calendar-day.empty {
+    visibility: hidden;
+}
+
+.calendar-day.has-event {
+    border-color: #b47b91;
+    background: rgba(139,73,99,.22);
+    color: #f1c9d5;
+}
+
+.calendar-day.has-event:after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #e3a9ba;
+}
+
+.calendar-day.today {
+    outline: 1px solid #e0c08e;
+    outline-offset: -2px;
+}
+
+.calendar-legend {
+    margin-top: 17px;
+    color: #bda6af;
+    font-size: 10px;
+}
+
+.calendar-legend span {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #e3a9ba;
+    margin-right: 7px;
+}
+
+.calendar-events-intro {
+    font-size: 11px;
+    color: #bda6af;
+    margin: 7px 0 18px;
+}
+
+.calendar-events {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.calendar-event {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 3px 12px;
+    padding: 12px 13px;
+    background: rgba(255,255,255,.025);
+    border-left: 2px solid #b47b91;
+}
+
+.event-date {
+    grid-row: span 2;
+    color: #dcaebe;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    align-self: center;
+}
+
+.calendar-event strong {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    color: #f0dce2;
+    font-size: 14px;
+}
+
+.calendar-event small {
+    color: #ad929e;
+    font-size: 9px;
+}
+
+.no-events {
+    color: #bda6af;
+    font-size: 12px;
+}
+
+.milestone-panel {
+    max-width: 1050px;
+    margin: 25px auto 70px;
+    text-align: center;
+    padding: 30px;
+}
+
+.milestone-panel h2 {
+    margin: 10px 0 25px;
+    font-size: 27px;
+}
+
+.milestone-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.milestone-item {
+    padding: 22px 15px;
+    background: rgba(255,255,255,.025);
+    border: 1px solid rgba(180,123,145,.35);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.milestone-item span {
+    font-family: 'Playfair Display', serif;
+    color: #d9b7c2;
+    font-size: 14px;
+}
+
+.milestone-item strong {
+    font-family: 'Playfair Display', serif;
+    color: #f0cbd6;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.milestone-item small {
+    color: #a98c99;
+    font-size: 10px;
 }
 
 /* TABLET */
@@ -1322,29 +1546,43 @@ button {
         grid-auto-rows: 150px;
     }
 
-    .videos-grid { grid-template-columns: repeat(2, 1fr); }
+    .videos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
     .letters-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 22px;
     }
 
-    .birthday-photo-film { grid-template-columns: repeat(2, 1fr); }
-    .birthday-photo img { height: 260px; }
+    .birthday-photo-film {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .birthday-photo img {
+        height: 260px;
+    }
 }
 
 /* TELEFON */
 
 @media (max-width: 550px) {
-    .page { padding: 25px 6%; }
+    .page {
+        padding: 25px 6%;
+    }
 
     .menu-grid {
         grid-template-columns: 1fr;
         gap: 14px;
     }
 
-    .menu-card { min-height: 155px; }
-    .page-heading { margin-bottom: 35px; }
+    .menu-card {
+        min-height: 155px;
+    }
+
+    .page-heading {
+        margin-bottom: 35px;
+    }
 
     .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1352,20 +1590,40 @@ button {
         gap: 8px;
     }
 
-    .gallery-item:nth-child(7n + 4) { grid-column: span 1; }
-    .videos-grid { grid-template-columns: 1fr; }
+    .gallery-item:nth-child(7n+4) {
+        grid-column: span 1;
+    }
+
+    .videos-grid {
+        grid-template-columns: 1fr;
+    }
 
     .letters-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 15px;
     }
 
-    .envelope { height: 155px; }
-    .letter-paper { padding: 55px 25px; }
+    .envelope {
+        height: 155px;
+    }
 
-    .lightbox { padding: 45px 15px; }
-    .lightbox img { max-width: 90%; max-height: 75vh; }
-    .lightbox-arrow { font-size: 38px; }
+    .letter-paper {
+        padding: 55px 25px;
+    }
+
+    .lightbox {
+        padding: 45px 15px;
+    }
+
+    .lightbox img {
+        max-width: 90%;
+        max-height: 75vh;
+    }
+
+    .lightbox-arrow {
+        font-size: 38px;
+    }
+
     .prev-arrow { left: 0; }
     .next-arrow { right: 0; }
 
@@ -1379,13 +1637,21 @@ button {
         height: 90px;
     }
 
-    .spotify-intro h2 { font-size: 43px; }
-    .spotify-container iframe { min-height: 500px; }
+    .spotify-intro h2 {
+        font-size: 43px;
+    }
 
-    /* Doğum günü mobil düzeni */
-    #birthdayPage { padding: 20px 6% 0; }
+    .spotify-container iframe {
+        min-height: 500px;
+    }
 
-    .birthday-intro { min-height: calc(100vh - 80px); }
+    #birthdayPage {
+        padding: 20px 6% 0;
+    }
+
+    .birthday-intro {
+        min-height: calc(100vh - 80px);
+    }
 
     .intro-number-wrap {
         height: 260px;
@@ -1408,7 +1674,9 @@ button {
         line-height: 1.8;
     }
 
-    .birthday-start-button { margin-top: 35px; }
+    .birthday-start-button {
+        margin-top: 35px;
+    }
 
     .birthday-hero {
         min-height: 610px;
@@ -1421,9 +1689,17 @@ button {
         padding-right: 8px;
     }
 
-    .birthday-hero h1 { font-size: 65px; }
-    .hero-subtitle { font-size: 14px; }
-    .hero-description { font-size: 12px; }
+    .birthday-hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
 
     .birthday-memories {
         padding: 75px 0 85px;
@@ -1435,24 +1711,77 @@ button {
     }
 
     .birthday-photo-film {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0,1fr));
         gap: 15px 12px;
         margin-top: 38px;
     }
 
-    .birthday-photo { padding: 6px 6px 10px; }
-    .birthday-photo img { height: 175px; }
-    .birthday-photo span { font-size: 6px; letter-spacing: 1px; }
+    .birthday-photo {
+        padding: 6px 6px 10px;
+    }
 
-    .birthday-letter-section { padding: 85px 0; }
+    .birthday-photo img {
+        height: 175px;
+    }
+
+    .birthday-photo span {
+        font-size: 6px;
+        letter-spacing: 1px;
+    }
+
+    .birthday-letter-section {
+        padding: 85px 0;
+    }
 
     .birthday-letter-card {
         padding: 35px 25px;
         min-height: 320px;
     }
 
-    .birthday-typewriter { font-size: 13px; }
+    .birthday-typewriter {
+        font-size: 13px;
+    }
 
-    .birthday-wish-section { padding: 80px 5px; }
-    .wish-message h3 { font-size: 42px; }
+    .birthday-wish-section {
+        padding: 80px 5px;
+    }
+
+    .wish-message h3 {
+        font-size: 42px;
+    }
+
+    .calendar-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .calendar-panel,
+    .calendar-events-panel {
+        padding: 20px 15px;
+    }
+
+    .calendar-day {
+        min-height: 38px;
+    }
+
+    .calendar-weekdays,
+    .calendar-days {
+        gap: 4px;
+    }
+
+    .countdown-card {
+        padding: 27px 15px;
+    }
+
+    .milestone-panel {
+        padding: 22px 15px;
+    }
+
+    .milestone-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .calendar-events-panel h2 {
+        font-size: 20px;
+    }
 }
